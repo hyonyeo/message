@@ -1,0 +1,70 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    word-break: keep-all;
+}
+
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: serif;
+}
+
+
+.song-grid {
+    border: 1px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    width: 100%;
+    height: auto;
+    padding: 30px 10px;
+    margin-bottom: 80px;
+}
+
+.song-grid li {
+    list-style: none;
+    border: 1px dotted gray;
+    width: 130px;
+    height: 130px;
+    padding: 10px;
+    margin: 12px;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow: hidden;
+}
+
+.song-grid li:nth-child(3n) {
+    font-size: 17px;
+    transform: rotate(-8deg);
+    writing-mode: vertical-rl;
+    border-style: solid;
+}
+
+.song-grid li:nth-child(3n+1) {
+    font-size: 13px;
+    transform: rotate(5deg);
+    letter-spacing: 1px;
+}
+
+.song-grid li:nth-child(3n+2) {
+    font-size: 15px;
+    transform: rotate(-3deg);
+    line-height: 1.8;
+}
+
+.song-grid li:nth-child(5n) {
+    transform: rotate(12deg);
+    width: 150px;
+    height: 150px;
+    font-size: 18px;
+}
+
+.song-grid li:nth-child(7n) {
+    writing-mode: vertical-rl;
+    transform: rotate(-15deg);
+    letter-spacing: -1px;
+}
